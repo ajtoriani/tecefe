@@ -1,0 +1,8 @@
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,88px);align-items:center}
+.lab h2{font-family:Manrope,var(--display);font-weight:800;letter-spacing:-.05em;font-size:clamp(2.3rem,5vw,5rem);color:#1C2157;margin:0 0 24px}
+.lab-sub{font-size:1.2rem;max-width:46ch;margin-bottom:32px}
+.lab-note{margin-top:20px;max-width:52ch;font-size:.88rem;color:#565B75}
+.lab-art{width:100%;max-width:760px;overflow:visible;justify-self:center}
+.wire{fill:none;stroke:#263D63;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}.node{fill:var(--paper);stroke:#263D63;stroke-width:11}
+@media(max-width:900px){.lab{grid-template-columns:1fr}}
+@media(max-width:640px){.lab .btn{width:100%}}

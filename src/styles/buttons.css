@@ -1,0 +1,16 @@
+/* Sistema único de botões. Um só lugar para altura, raio, tipografia, hover e foco. */
+:root{--btn-h:54px;--btn-px:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:var(--btn-h);padding:0 var(--btn-px);border-radius:999px;border:2px solid var(--blue);background:var(--blue);color:#fff;font:700 1.02rem/1 Inter,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn svg{flex:none;transition:translate .2s ease}
+.btn:hover{transform:translateY(-2px);background:#34559A;border-color:#34559A;box-shadow:0 12px 26px rgb(61 98 168/.3)}
+.btn:hover svg,.btn:focus-visible svg{translate:5px 0}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn:focus-visible{outline:3px solid #1C2157;outline-offset:3px}
+.btn--secondary{background:transparent;color:var(--blue);border-color:var(--blue)}
+.btn--secondary:hover{background:var(--blue-soft);color:#243F73;border-color:#34559A;box-shadow:none}
+.btn--light{background:#fff;border-color:#fff;color:var(--navy)}.btn--light:hover{background:var(--lilac-soft);border-color:var(--lilac-soft);box-shadow:0 12px 26px rgb(0 0 0/.2)}.btn--light:focus-visible{outline-color:#fff}
+.btn--dark{background:var(--navy);border-color:var(--navy)}.btn--dark:hover{background:#6A3FD0;border-color:#6A3FD0;box-shadow:0 12px 26px rgb(106 63 208/.3)}
+.btn--full{width:100%}
+.btn:disabled,.btn[aria-disabled=true]{opacity:.6;cursor:not-allowed;transform:none;box-shadow:none}
+.btn:disabled:hover{background:var(--blue);border-color:var(--blue)}
+@media(max-width:640px){.btn{--btn-px:24px}}

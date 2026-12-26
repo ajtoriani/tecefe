@@ -1,0 +1,8 @@
+.cinvite{padding-top:clamp(56px,8vw,120px)!important;padding-bottom:clamp(40px,6vw,96px)!important}
+.cinvite-panel{position:relative;overflow:hidden;border-radius:40px;background:linear-gradient(135deg,#1C3F8F,#2A55B8 60%,#2F6BE0);color:#fff;display:grid;grid-template-columns:6fr 6fr;align-items:center;gap:clamp(16px,3vw,48px);padding:clamp(32px,5vw,72px)}
+.ci-blob{position:absolute;border-radius:46% 54% 52% 48%/55% 45% 55% 45%;background:rgb(255 255 255/.07);pointer-events:none}.ci-b1{width:46%;aspect-ratio:1;left:-12%;bottom:-40%}.ci-b2{width:30%;aspect-ratio:1;right:-8%;top:-24%}
+.ci-mascots{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center}
+.ci-mascots img{width:36%;height:auto;filter:drop-shadow(0 14px 14px rgb(0 0 0/.28))}.ci-mascots img:nth-child(2){margin:0 -4%;width:40%;position:relative;z-index:2;margin-bottom:6%}
+.ci-copy{position:relative;z-index:1;text-align:left}.cinvite .ci-copy h2{font-family:Manrope,var(--display);font-weight:800;letter-spacing:-.045em;color:#fff;font-size:clamp(2rem,3.8vw,3.8rem);line-height:1.05;max-width:none}
+.cinvite .ci-copy p{margin:22px 0 30px;max-width:46ch;color:#E6EEFF;font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.65}
+@media(max-width:900px){.cinvite-panel{grid-template-columns:1fr;border-radius:32px}.cinvite .ci-copy{text-align:center}.cinvite .ci-copy p{margin-inline:auto}.ci-mascots{max-width:420px;margin:auto}.ci-copy .btn{width:100%}}
